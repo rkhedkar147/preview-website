@@ -1454,24 +1454,39 @@ section {
     
     /* Page Header Mobile */
     .page-header {
-        height: 40vh;
+        height: 50vh;
         margin-top: 80px;
-        padding: 2rem 0;
+        padding: 3rem 0 2rem 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .page-header-content {
+        text-align: center;
+        padding: 0 1rem;
     }
     
     .page-header h1 {
         font-size: 2rem;
         line-height: 1.2;
+        margin-bottom: 0.5rem;
+        word-wrap: break-word;
+        overflow-wrap: break-word;
     }
     
     .page-header p {
         font-size: 1rem;
+        line-height: 1.5;
+        word-wrap: break-word;
+        overflow-wrap: break-word;
     }
     
     /* Hero Section Mobile */
     .hero {
         min-height: 100vh;
-        padding: 2rem 0;
+        padding: 6rem 0 2rem 0;
+        margin-top: 0;
     }
     
     .hero-content {
@@ -1479,16 +1494,23 @@ section {
         text-align: center;
         gap: 2rem;
         padding: 0 1rem;
+        margin-top: 2rem;
     }
     
     .hero-title {
         font-size: 2.2rem;
         line-height: 1.3;
+        margin-bottom: 1rem;
+        word-wrap: break-word;
+        overflow-wrap: break-word;
     }
     
     .hero-subtitle {
         font-size: 1.1rem;
         line-height: 1.6;
+        margin-bottom: 1.5rem;
+        word-wrap: break-word;
+        overflow-wrap: break-word;
     }
     
     .hero-buttons {
@@ -1739,9 +1761,16 @@ section {
     
     /* Page Header Small Mobile */
     .page-header {
-        height: 35vh;
+        height: 45vh;
         margin-top: 70px;
-        padding: 1rem 0;
+        padding: 2rem 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .page-header-content {
+        padding: 0 0.5rem;
     }
     
     .page-header h1 {
@@ -1758,12 +1787,14 @@ section {
     /* Hero Section Small Mobile */
     .hero {
         min-height: 100vh;
-        padding: 1rem 0;
+        padding: 5rem 0 1rem 0;
+        margin-top: 0;
     }
     
     .hero-content {
         padding: 0 0.5rem;
         gap: 1.5rem;
+        margin-top: 1rem;
     }
     
     .hero-title {
@@ -1800,7 +1831,16 @@ section {
     
     /* Section Spacing */
     section {
-        padding: 3rem 0;
+        padding: 4rem 0;
+    }
+    
+    /* Ensure proper spacing for content sections */
+    .about-detailed,
+    .services-detailed,
+    .projects-detailed,
+    .contact-detailed {
+        padding: 4rem 0;
+        margin-top: -2rem;
     }
     
     .section-title {
@@ -2123,25 +2163,49 @@ section {
 }
 
 /* Landscape mobile optimization */
-@media (max-width: 768px) and (orientation: landscape) {
+@media (max-width: 768px) and (orientation: landscape) and (max-height: 500px) {
     .hero {
-        height: 100vh;
-        min-height: auto;
+        height: auto;
+        min-height: 100vh;
+        padding: 3rem 0 2rem 0;
     }
     
     .page-header {
-        height: 50vh;
+        height: 40vh;
+        min-height: 300px;
     }
     
     .hero-content {
         grid-template-columns: 1fr 1fr;
         gap: 2rem;
         align-items: center;
+        margin-top: 1rem;
     }
     
     .hero-stats {
         grid-template-columns: repeat(3, 1fr);
         gap: 1rem;
+    }
+    
+    .hero-title {
+        font-size: 1.8rem;
+        line-height: 1.2;
+    }
+    
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+    
+    .section-title {
+        font-size: 1.8rem;
+    }
+    
+    .nav-container {
+        height: 60px;
+    }
+    
+    .nav-menu {
+        top: 60px;
     }
 }
 
