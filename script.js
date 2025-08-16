@@ -42,10 +42,11 @@ class Navigation {
     }
     
     handleNavClick(e) {
-        e.preventDefault();
         const href = e.target.getAttribute('href');
         
+        // If it's an anchor link on the current page
         if (href.startsWith('#')) {
+            e.preventDefault();
             const target = $(href);
             if (target) {
                 const offsetTop = target.offsetTop - 80;
@@ -55,6 +56,7 @@ class Navigation {
                 });
             }
         }
+        // For page navigation, let the browser handle it naturally
         
         this.closeMenu();
     }

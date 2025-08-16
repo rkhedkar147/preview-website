@@ -2,7 +2,7 @@
 
 ## Overview
 
-A professional multi-disciplinary engineering consulting website for Radiant Consulting Engineers, showcasing 20 years of expertise in HVAC, Electrical, Fire Protection, Public Health, Security, and Energy Management services. The site features a modern, responsive design with smooth navigation, animated elements, and a comprehensive presentation of engineering services and project portfolio.
+A professional multi-disciplinary engineering consulting website for Radiant Consulting Engineers, showcasing 20 years of expertise in HVAC, Electrical, Fire Protection, Public Health, Security, and Energy Management services. The site features a modern, responsive design with separate pages for each section, smooth navigation, animated elements, and a comprehensive presentation of engineering services and project portfolio across multiple project categories including Hospitality, Residential, Commercial, Hospitals, Institutions, Infrastructure, and Industrial Warehouses.
 
 ## User Preferences
 
@@ -12,10 +12,12 @@ Preferred communication style: Simple, everyday language.
 
 ### Frontend Architecture
 
-**Single Page Application (SPA) Design**
+**Multi-Page Website Design**
 - Pure HTML, CSS, and JavaScript implementation without frameworks
+- Separate pages for each major section: Home, About, Services, Projects, and Contact
 - Modular JavaScript architecture using ES6 classes for component organization
 - Responsive design using CSS Grid and Flexbox for optimal cross-device compatibility
+- Consistent navigation and styling across all pages
 
 **Component Structure**
 - Navigation class handles menu interactions, smooth scrolling, and mobile responsiveness

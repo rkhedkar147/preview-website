@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Engineering Projects Portfolio - Hospitality, Residential, Commercial, Hospitals, Institutions, Infrastructure, and Industrial Warehouses by Radiant Consulting Engineers.">
+    <title>Our Projects | Radiant Consulting Engineers</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html"><h2>Radiant<span class="accent">CE</span></h2></a>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="projects.html" class="nav-link active">Projects</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-background">
+            <div class="floating-shapes"></div>
+        </div>
+        <div class="container">
+            <div class="page-header-content">
+                <h1>Our Projects</h1>
+                <p>Showcasing our expertise across diverse project types and industries</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects-detailed">
+        <div class="container">
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="hospitality">Hospitality</button>
+                <button class="filter-btn" data-filter="residential">Residential</button>
+                <button class="filter-btn" data-filter="commercial">Commercial</button>
+                <button class="filter-btn" data-filter="hospitals">Hospitals</button>
+                <button class="filter-btn" data-filter="institutions">Institutions</button>
+                <button class="filter-btn" data-filter="infrastructure">Infrastructure</button>
+                <button class="filter-btn" data-filter="industrial">Industrial Warehouses</button>
+            </div>
+            
+            <div class="projects-grid" id="projects-grid">
+                <!-- Hospitality Projects -->
+                <div class="project-item" data-category="hospitality">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1564501049412-61c2a3083791?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Luxury Resort Complex" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h3>Luxury Resort Complex</h3>
+                                <p>Complete MEP design for 500-room resort including advanced HVAC, lighting systems, and comprehensive fire protection for guest safety and comfort.</p>
+                                <div class="project-details">
+                                    <span class="project-size">500 Rooms</span>
+                                    <span class="project-year">2023</span>
+                                </div>
+                                <div class="project-tags">
+                                    <span class="tag">HVAC</span>
+                                    <span class="tag">Electrical</span>
+                                    <span class="tag">Fire Protection</span>
+                                    <span class="tag">Energy Management</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-item" data-category="hospitality">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Boutique Hotel Downtown" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h3>Boutique Hotel Downtown</h3>
+                                <p>Historic building renovation with modern MEP systems integration while preserving architectural character and ensuring guest comfort.</p>
+                                <div class="project-details">
+                                    <span class="project-size">150 Rooms</span>
+                                    <span class="project-year">2022</span>
+                                </div>
+                                <div class="project-tags">
+                                    <span class="tag">Renovation</span>
+                                    <span class="tag">HVAC</span>
+                                    <span class="tag">Security</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Residential Projects -->
+                <div class="project-item" data-category="residential">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Luxury Residential Tower" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h3>Luxury Residential Tower</h3>
+                                <p>40-story residential tower with smart home integration, energy-efficient systems, and advanced security for premium living experience.</p>
+                                <div class="project-details">
+                                    <span class="project-size">300 Units</span>
+                                    <span class="project-year">2023</span>
+                                </div>
+                                <div class="project-tags">
+                                    <span class="tag">Smart Systems</span>
+                                    <span class="tag">HVAC</span>
+                                    <span class="tag">Security</span>
+                                    <span class="tag">Energy Management</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-item" data-category="residential">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Sustainable Housing Community" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h3>Sustainable Housing Community</h3>
+                                <p>Eco-friendly residential development with renewable energy systems, efficient HVAC, and water conservation technologies.</p>
+                                <div class="project-details">
+                                    <span class="project-size">200 Homes</span>
+                                    <span class="project-year">2024</span>
+                                </div>
+                                <div class="project-tags">
+                                    <span class="tag">Sustainability</span>
+                                    <span class="tag">Renewable Energy</span>
+                                    <span class="tag">Public Health</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Commercial Projects -->
+                <div class="project-item" data-category="commercial">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Corporate Headquarters" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h3>Corporate Headquarters</h3>
+                                <p>50-story office building with intelligent building systems, energy-efficient design, and comprehensive security integration.</p>
+                                <div class="project-details">
+                                    <span class="project-size">1.2M sq ft</span>
+                                    <span class="project-year">2023</span>
+                                </div>
+                                <div class="project-tags">
+                                    <span class="tag">Smart Building</span>
+                                    <span class="tag">HVAC</span>
+                                    <span class="tag">Electrical</span>
+                                    <span class="tag">Security</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-item" data-category="commercial">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1555636222-cae831e670b3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Shopping Center Complex" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h3>Shopping Center Complex</h3>
+                                <p>Large-scale retail complex with advanced climate control, efficient lighting systems, and comprehensive fire protection design.</p>
+                                <div class="project-details">
+                                    <span class="project-size">800K sq ft</span>
+                                    <span class="project-year">2022</span>
+                                </div>
+                                <div class="project-tags">
+                                    <span class="tag">HVAC</span>
+                                    <span class="tag">Fire Protection</span>
+                                    <span class="tag">Electrical</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hospital Projects -->
+                <div class="project-item" data-category="hospitals">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Regional Medical Center" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h3>Regional Medical Center</h3>
+                                <p>500-bed hospital with specialized HVAC for operating rooms, medical gas systems, and advanced fire protection for patient safety.</p>
+                                <div class="project-details">
+                                    <span class="project-size">500 Beds</span>
+                                    <span class="project-year">2024</span>
+                                </div>
+                                <div class="project-tags">
+                                    <span class="tag">Medical HVAC</span>
+                                    <span class="tag">Public Health</span>
+                                    <span class="tag">Fire Protection</span>
+                                    <span class="tag">Emergency Systems</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-item" data-category="hospitals">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1632053002491-5a2c4a0b0e5f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Specialty Surgery Center" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h3>Specialty Surgery Center</h3>
+                                <p>State-of-the-art surgical facility with cleanroom HVAC, medical gas distribution, and critical power systems for surgical excellence.</p>
+                                <div class="project-details">
+                                    <span class="project-size">20 OR Suites</span>
+                                    <span class="project-year">2023</span>
+                                </div>
+                                <div class="project-tags">
+                                    <span class="tag">Cleanroom HVAC</span>
+                                    <span class="tag">Medical Gas</span>
+                                    <span class="tag">Critical Power</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Institution Projects -->
+                <div class="project-item" data-category="institutions">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1562774053-701939374585?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="University Campus Center" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h3>University Campus Center</h3>
+                                <p>Multi-use academic building with flexible HVAC zones, advanced lighting controls, and integrated security systems for student safety.</p>
+                                <div class="project-details">
+                                    <span class="project-size">400K sq ft</span>
+                                    <span class="project-year">2023</span>
+                                </div>
+                                <div class="project-tags">
+                                    <span class="tag">Educational</span>
+                                    <span class="tag">Flexible Systems</span>
+                                    <span class="tag">Security</span>
+                                    <span class="tag">Energy Efficient</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-item" data-category="institutions">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1589829085413-56de8ae18c73?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Government Office Complex" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h3>Government Office Complex</h3>
+                                <p>Secure government facility with specialized security systems, efficient HVAC, and compliance with federal building standards.</p>
+                                <div class="project-details">
+                                    <span class="project-size">300K sq ft</span>
+                                    <span class="project-year">2022</span>
+                                </div>
+                                <div class="project-tags">
+                                    <span class="tag">High Security</span>
+                                    <span class="tag">HVAC</span>
+                                    <span class="tag">Compliance</span>
+                                    <span class="tag">Emergency Systems</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Infrastructure Projects -->
+                <div class="project-item" data-category="infrastructure">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1590048675633-1b0f5cd1b3d9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Metropolitan Transit Hub" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h3>Metropolitan Transit Hub</h3>
+                                <p>Major transportation infrastructure with comprehensive MEP design including HVAC, electrical, and fire protection systems for public safety.</p>
+                                <div class="project-details">
+                                    <span class="project-size">2M sq ft</span>
+                                    <span class="project-year">2024</span>
+                                </div>
+                                <div class="project-tags">
+                                    <span class="tag">Transit</span>
+                                    <span class="tag">HVAC</span>
+                                    <span class="tag">Electrical</span>
+                                    <span class="tag">Fire Protection</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-item" data-category="infrastructure">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1611176035158-a50cc5d7c3f9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Water Treatment Facility" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h3>Water Treatment Facility</h3>
+                                <p>Advanced public health engineering for municipal water treatment with energy-efficient systems and comprehensive monitoring.</p>
+                                <div class="project-details">
+                                    <span class="project-size">50 MGD</span>
+                                    <span class="project-year">2023</span>
+                                </div>
+                                <div class="project-tags">
+                                    <span class="tag">Public Health</span>
+                                    <span class="tag">Energy Management</span>
+                                    <span class="tag">Process Control</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Industrial Warehouse Projects -->
+                <div class="project-item" data-category="industrial">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Automated Distribution Center" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h3>Automated Distribution Center</h3>
+                                <p>1 million sq ft automated warehouse with high-efficiency HVAC, advanced electrical systems, and comprehensive fire protection.</p>
+                                <div class="project-details">
+                                    <span class="project-size">1M sq ft</span>
+                                    <span class="project-year">2024</span>
+                                </div>
+                                <div class="project-tags">
+                                    <span class="tag">Automation</span>
+                                    <span class="tag">HVAC</span>
+                                    <span class="tag">Fire Protection</span>
+                                    <span class="tag">Energy Efficient</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-item" data-category="industrial">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1565031491910-e57fac031c41?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Manufacturing Facility" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h3>Manufacturing Facility</h3>
+                                <p>Advanced manufacturing plant with specialized HVAC for production processes, high-voltage electrical systems, and industrial safety systems.</p>
+                                <div class="project-details">
+                                    <span class="project-size">800K sq ft</span>
+                                    <span class="project-year">2023</span>
+                                </div>
+                                <div class="project-tags">
+                                    <span class="tag">Manufacturing</span>
+                                    <span class="tag">Process HVAC</span>
+                                    <span class="tag">Industrial Electrical</span>
+                                    <span class="tag">Safety Systems</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Let's Build Something Amazing Together</h2>
+                <p>Ready to start your next engineering project? Contact our expert team for a consultation and discover how we can bring your vision to life.</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-primary">Start Your Project</a>
+                    <a href="services.html" class="btn btn-secondary">Explore Services</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Radiant<span class="accent">CE</span></h3>
+                    <p>Leading multi-disciplinary engineering consultancy delivering innovative solutions for modern infrastructure challenges.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Project Types</h4>
+                    <ul>
+                        <li><a href="projects.html#hospitality">Hospitality</a></li>
+                        <li><a href="projects.html#residential">Residential</a></li>
+                        <li><a href="projects.html#commercial">Commercial</a></li>
+                        <li><a href="projects.html#hospitals">Hospitals</a></li>
+                        <li><a href="projects.html#institutions">Institutions</a></li>
+                        <li><a href="projects.html#infrastructure">Infrastructure</a></li>
+                        <li><a href="projects.html#industrial">Industrial</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Engineering Plaza, Tech City, TC 12345</p>
+                    <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                    <p><i class="fas fa-envelope"></i> info@radiantce.com</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Radiant Consulting Engineers. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
