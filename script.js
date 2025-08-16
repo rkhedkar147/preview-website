@@ -15,18 +15,41 @@ class Navigation {
     }
     
     init() {
-        this.hamburger.addEventListener('click', () => this.toggleMenu());
+        // Hamburger menu events
+        this.hamburger?.addEventListener('click', (e) => {
+            e.preventDefault();
+            this.toggleMenu();
+        });
+        
+        // Touch events for better mobile responsiveness
+        this.hamburger?.addEventListener('touchstart', (e) => {
+            e.preventDefault();
+            this.toggleMenu();
+        });
+        
+        // Navigation link events
         this.navLinks.forEach(link => {
             link.addEventListener('click', (e) => this.handleNavClick(e));
         });
         
+        // Window events
         window.addEventListener('scroll', () => this.handleScroll());
         window.addEventListener('resize', () => this.handleResize());
         
-        // Close menu when clicking outside
+        // Close menu when clicking outside on mobile
         document.addEventListener('click', (e) => {
-            if (!this.navbar.contains(e.target) && this.navMenu.classList.contains('active')) {
+            if (window.innerWidth <= 768 && 
+                this.navMenu?.classList.contains('active') && 
+                !this.navMenu.contains(e.target) && 
+                !this.hamburger?.contains(e.target)) {
                 this.closeMenu();
+            }
+        });
+        
+        // Prevent body scroll when menu is open
+        this.navMenu?.addEventListener('touchmove', (e) => {
+            if (this.navMenu.classList.contains('active')) {
+                e.preventDefault();
             }
         });
     }
